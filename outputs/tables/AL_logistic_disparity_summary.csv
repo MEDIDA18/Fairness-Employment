@@ -1,0 +1,5 @@
+state,model,metric,max_min_gap,std,mean
+AL,logistic,tpr,0.0,,0.8636363636363636
+AL,logistic,fpr,0.0,,0.2850467289719626
+AL,logistic,fnr,0.0,,0.13636363636363635
+AL,logistic,ece,0.0,,0.08501294428771518

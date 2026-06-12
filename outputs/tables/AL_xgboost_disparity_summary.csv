@@ -1,0 +1,5 @@
+state,model,metric,max_min_gap,std,mean
+AL,xgboost,tpr,0.0,,0.8441558441558441
+AL,xgboost,fpr,0.0,,0.22897196261682243
+AL,xgboost,fnr,0.0,,0.15584415584415584
+AL,xgboost,ece,0.0,,0.0603457768447697
